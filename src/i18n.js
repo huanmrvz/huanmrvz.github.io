@@ -32,6 +32,9 @@ export const translations = {
     "lightbox.open": "Открыть оригинал",
     "lightbox.close": "Закрыть",
     "lightbox.title": "Просмотр работы",
+    "lightbox.videoError": "Не удалось загрузить видео во встроенном плеере.",
+    "lightbox.videoErrorCode": "Код ошибки браузера",
+    "lightbox.openVideo": "Открыть видео отдельно",
   },
   en: {
     logo: "huanmrvz",
@@ -66,6 +69,9 @@ export const translations = {
     "lightbox.open": "Open original",
     "lightbox.close": "Close",
     "lightbox.title": "Work preview",
+    "lightbox.videoError": "The video could not be loaded in the embedded player.",
+    "lightbox.videoErrorCode": "Browser error code",
+    "lightbox.openVideo": "Open video separately",
   },
 };
 
