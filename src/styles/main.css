@@ -934,7 +934,9 @@ button {
 /* Works — billboard collage */
 .works-grid {
   display: grid;
-  gap: 1rem;
+  width: min(94%, 76rem);
+  margin-inline: auto;
+  gap: 0.9rem;
   grid-template-columns: 1fr;
   align-items: start;
 }
@@ -1102,7 +1104,7 @@ button {
 @media (min-width: 720px) {
   .works-grid {
     grid-template-columns: repeat(12, 1fr);
-    gap: 1.25rem 1.1rem;
+    gap: 1.1rem 1rem;
     padding-bottom: 0.75rem;
   }
 
@@ -1114,7 +1116,7 @@ button {
 
   .work-item--vertical {
     width: 100%;
-    max-width: 21rem;
+    max-width: 19.5rem;
     justify-self: center;
   }
 
@@ -1147,11 +1149,11 @@ button {
 
 @media (min-width: 980px) {
   .works-grid {
-    gap: 1.4rem 1.2rem;
+    gap: 1.25rem 1.05rem;
   }
 
   .work-item--vertical {
-    max-width: 23rem;
+    max-width: 21.5rem;
   }
 }
 
