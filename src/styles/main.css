@@ -1157,8 +1157,8 @@ button {
   }
 }
 
-/* Wide desktop: loose five-card collage matching the portfolio reference. */
-@media (min-width: 1440px) {
+/* Desktop collage: activate at common laptop CSS viewport widths. */
+@media (min-width: 1200px) {
   .works {
     max-width: none;
     padding-inline: 0;
