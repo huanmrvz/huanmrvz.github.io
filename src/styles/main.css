@@ -1545,11 +1545,6 @@ body:has(.lightbox) .fab-telegram {
   display: block;
   object-fit: contain;
   outline: none;
-  opacity: 0;
-  transition: opacity 0.28s ease;
-}
-
-.lightbox-video.is-ready {
   opacity: 1;
 }
 
