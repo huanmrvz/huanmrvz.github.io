@@ -12,13 +12,17 @@ export function Lightbox({ active, onClose }) {
   const videoRef = useRef(null);
   const previouslyFocused = useRef(null);
   const [mediaReady, setMediaReady] = useState(false);
+  const [mediaError, setMediaError] = useState(null);
 
   useEffect(() => {
     if (!open) {
       setMediaReady(false);
+      setMediaError(null);
       return undefined;
     }
 
+    setMediaReady(false);
+    setMediaError(null);
     previouslyFocused.current = document.activeElement;
     document.body.style.overflow = "hidden";
     document.body.classList.add("lightbox-open");
@@ -119,17 +123,39 @@ export function Lightbox({ active, onClose }) {
         className={`lightbox-inner${vertical ? " is-vertical" : ""}${hasVideo ? " has-native" : ""}`}
       >
         {hasVideo ? (
-          <video
-            key={active.video}
-            ref={videoRef}
-            className={`lightbox-video${mediaReady ? " is-ready" : ""}`}
-            src={active.video}
-            controls
-            playsInline
-            preload="metadata"
-            poster={active.poster || undefined}
-            onCanPlay={() => setMediaReady(true)}
-          />
+          <>
+            <video
+              key={active.video}
+              ref={videoRef}
+              className={`lightbox-video${mediaReady ? " is-ready" : ""}${mediaError !== null ? " has-error" : ""}`}
+              src={active.video}
+              controls
+              playsInline
+              preload="metadata"
+              poster={active.poster || undefined}
+              onCanPlay={() => {
+                setMediaError(null);
+                setMediaReady(true);
+              }}
+              onError={(event) => {
+                setMediaError(event.currentTarget.error?.code ?? 0);
+                setMediaReady(true);
+              }}
+            />
+            {mediaError !== null ? (
+              <div className="lightbox-media-error" role="alert">
+                <p>{t("lightbox.videoError")}</p>
+                <span>{t("lightbox.videoErrorCode")}: {mediaError}</span>
+                <a
+                  href={active.video}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t("lightbox.openVideo")}
+                </a>
+              </div>
+            ) : null}
+          </>
         ) : (
           <iframe
             title={active.title || t("lightbox.title")}
