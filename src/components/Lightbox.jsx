@@ -1,7 +1,6 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useLanguage } from "../context/LanguageContext.jsx";
 import { isVerticalWork } from "../data/works.js";
-import { preloadVideo } from "../lib/preloadVideo.js";
 
 export function Lightbox({ active, onClose }) {
   const { t } = useLanguage();
@@ -23,10 +22,6 @@ export function Lightbox({ active, onClose }) {
     previouslyFocused.current = document.activeElement;
     document.body.style.overflow = "hidden";
     document.body.classList.add("lightbox-open");
-
-    if (hasVideo && active.video) {
-      preloadVideo(active.video);
-    }
 
     const focusTimer = requestAnimationFrame(() => {
       if (hasVideo && videoRef.current) {
@@ -86,6 +81,8 @@ export function Lightbox({ active, onClose }) {
       if (el) {
         el.pause();
         el.currentTime = 0;
+        el.removeAttribute("src");
+        el.load();
       }
       document.body.style.overflow = "";
       document.body.classList.remove("lightbox-open");
@@ -129,7 +126,7 @@ export function Lightbox({ active, onClose }) {
             src={active.video}
             controls
             playsInline
-            preload="auto"
+            preload="metadata"
             poster={active.poster || undefined}
             onCanPlay={() => setMediaReady(true)}
           />
