@@ -1157,6 +1157,63 @@ button {
   }
 }
 
+/* Wide desktop: loose five-card collage matching the portfolio reference. */
+@media (min-width: 1440px) {
+  .works {
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  .works .section-head {
+    width: min(94vw, 1600px);
+    margin-inline: auto;
+  }
+
+  .works-grid {
+    width: min(94vw, 1600px);
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 1.25rem 1.1rem;
+    align-items: start;
+  }
+
+  .work-item,
+  .work-item--vertical {
+    width: 100%;
+    max-width: none;
+    justify-self: stretch;
+  }
+
+  .work-item:nth-child(1) {
+    grid-column: 1 / span 3;
+    margin-top: 5rem;
+    rotate: -1deg;
+  }
+
+  .work-item:nth-child(2) {
+    grid-column: 4 / span 2;
+    margin-top: 15rem;
+    rotate: 0.8deg;
+  }
+
+  .work-item:nth-child(3) {
+    grid-column: 6 / span 2;
+    margin-top: 1rem;
+    rotate: 1deg;
+  }
+
+  .work-item:nth-child(4) {
+    grid-column: 8 / span 2;
+    margin-top: 21rem;
+    rotate: -0.8deg;
+  }
+
+  .work-item:nth-child(5) {
+    grid-column: 10 / span 3;
+    margin-top: 4rem;
+    rotate: 0.8deg;
+  }
+}
+
 /* About — typographic stage */
 .about {
   position: relative;
