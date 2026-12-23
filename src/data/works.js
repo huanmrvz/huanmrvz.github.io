@@ -51,17 +51,6 @@ export const works = [
     span: 5,
   },
   {
-    id: "svoya-igra",
-    title: { ru: "Своя игра", en: "Jeopardy" },
-    tag: { ru: "Квиз", en: "Quiz" },
-    poster: null,
-    preview: null,
-    video: "https://raw.githubusercontent.com/huanmrvz/huanmrvz.github.io/main/%D1%81%D0%B2%D0%BE%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0%20%D0%BD%D0%B3_2_compressed.mp4",
-    url: null,
-    vertical: true,
-    span: 5,
-  },
-  {
     id: "burger-cut",
     title: { ru: "Burger Cut", en: "Burger Cut" },
     tag: { ru: "Стиль", en: "Style" },
