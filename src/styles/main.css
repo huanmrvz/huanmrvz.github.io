@@ -1201,9 +1201,9 @@ button {
   }
 
   .work-item--burger-cut {
-    grid-column: 10 / span 6;
+    grid-column: 13 / span 7;
     grid-row: 1;
-    margin-top: 20rem;
+    margin-top: 21.5rem;
     rotate: -0.5deg;
     z-index: 2;
   }
@@ -1431,9 +1431,15 @@ button {
 
 @media (min-width: 820px) {
   .contact-layout {
-    grid-template-columns: minmax(12rem, 18rem) 1fr;
-    gap: 3rem;
+    grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr);
+    gap: clamp(2rem, 4vw, 3.5rem);
     align-items: start;
+  }
+
+  .contact-main,
+  .contact-huge,
+  .contact-huge li {
+    min-width: 0;
   }
 
   .contact-float-lead {
@@ -1442,10 +1448,24 @@ button {
 
   .contact-huge a {
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
-    gap: 1.5rem;
+    gap: 0.35rem 1.25rem;
     padding: 1.1rem 0;
+  }
+
+  .contact-huge-label {
+    min-width: 0;
+    font-size: clamp(2.2rem, 6.5vw, 6rem);
+    overflow-wrap: anywhere;
+  }
+
+  .contact-huge-value {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    text-align: right;
   }
 }
 
