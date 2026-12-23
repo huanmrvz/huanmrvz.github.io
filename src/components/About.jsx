@@ -65,27 +65,6 @@ export function About() {
         {t("about.title")}
       </p>
 
-      <div className="about-stage">
-        <span className="about-float about-float--a" aria-hidden="true">
-          {t("about.mark1")}
-        </span>
-        <span className="about-float about-float--b" aria-hidden="true">
-          {t("about.mark2")}
-        </span>
-        <span className="about-float about-float--c" aria-hidden="true">
-          {t("about.mark3")}
-        </span>
-
-        <h2 className="about-statement">
-          <span className="about-line" data-about-line>
-            {t("about.line1a")} <em className="accent soft">{t("about.line1b")}</em>
-          </span>
-          <span className="about-line" data-about-line>
-            <em className="accent">{t("about.line2a")}</em> {t("about.line2b")}
-          </span>
-        </h2>
-      </div>
-
       <div className="about-proof" data-about-line>
         <p className="about-text">{t("about.proof")}</p>
         <ul className="about-chips">
