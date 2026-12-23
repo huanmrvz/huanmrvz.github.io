@@ -1225,12 +1225,13 @@ button {
 .about {
   position: relative;
   max-width: none;
+  padding-top: clamp(2.5rem, 6vw, 4rem);
   padding-inline: 0;
   overflow: clip;
 }
 
 .about-kicker {
-  margin: 0 auto 2rem;
+  margin: 0 auto 0.75rem;
   max-width: var(--max);
   padding-left: calc(var(--pad) + var(--safe-left));
   padding-right: calc(var(--pad) + var(--safe-right));
