@@ -1201,7 +1201,7 @@ button {
   }
 
   .work-item--burger-cut {
-    grid-column: 8 / span 11;
+    grid-column: 10 / span 6;
     grid-row: 1;
     margin-top: 20rem;
     rotate: -0.5deg;
