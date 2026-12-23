@@ -16,6 +16,7 @@ export default function App() {
   return (
     <LanguageProvider>
       <SmoothScroll>
+        <div className="webcore-atmosphere" aria-hidden="true" />
         <div className="grain" aria-hidden="true" />
         <Header />
         <main id="top">
