@@ -1184,44 +1184,45 @@ button {
     justify-self: stretch;
   }
 
-  /* Large opening work on the left. */
-  .work-item:nth-child(1) {
+  /* Explicit placement avoids auto-grid reflow between the collage cards. */
+  .work-item--fonts-motion {
     grid-column: 1 / span 3;
+    grid-row: 1;
     margin-top: 0;
     rotate: -0.8deg;
   }
 
-  /* Small monitor card, tucked below the first work. */
-  .work-item:nth-child(2) {
+  .work-item--qwiz-ny {
     grid-column: 4 / span 2;
+    grid-row: 1;
     margin-top: 10rem;
     rotate: 0.6deg;
   }
 
-  /* Tall red Glidex card in the upper middle. */
-  .work-item:nth-child(3) {
+  .work-item--glidex {
     grid-column: 6 / span 2;
+    grid-row: 1;
     margin-top: 0;
     rotate: 0.8deg;
   }
 
-  /* Hair Care moves to the upper-right cluster. */
-  .work-item:nth-child(4) {
+  .work-item--hair-care {
     grid-column: 8 / span 2;
+    grid-row: 1;
     margin-top: 12rem;
     rotate: -0.7deg;
   }
 
-  /* One Своя игра card at the far right. */
-  .work-item:nth-child(5) {
+  .work-item--svoya-igra {
     grid-column: 10 / span 3;
+    grid-row: 1;
     margin-top: 0;
     rotate: 0.6deg;
   }
 
-  /* Wide Burger Cut card forms the lower row. */
-  .work-item:nth-child(6) {
+  .work-item--burger-cut {
     grid-column: 4 / span 8;
+    grid-row: 2;
     margin-top: 0;
     rotate: -0.3deg;
   }
