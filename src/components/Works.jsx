@@ -44,7 +44,7 @@ function WorkCard({ work, lang, watchLabel, onOpenWork, index }) {
 
   return (
     <a
-      className={`work-item${work.vertical ? " work-item--vertical" : ""}`}
+      className={`work-item work-item--${work.id}${work.vertical ? " work-item--vertical" : ""}`}
       href={work.url || "#works"}
       data-reveal
       data-cursor="watch"
