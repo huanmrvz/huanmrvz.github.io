@@ -48,7 +48,10 @@ body {
   font-family: var(--font-body);
   font-weight: 400;
   color: var(--ink);
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse at 18% 22%, rgba(52, 112, 112, 0.075), transparent 34rem),
+    radial-gradient(ellipse at 82% 68%, rgba(39, 78, 82, 0.055), transparent 30rem),
+    var(--bg);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
@@ -85,6 +88,56 @@ button {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
+}
+
+/* Webcore atmosphere — restrained glass-block grid and CRT scanlines */
+.webcore-atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0.16;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(175, 220, 218, 0.035) 0,
+      rgba(175, 220, 218, 0.035) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0,
+      transparent 11.7rem,
+      rgba(126, 181, 178, 0.055) 11.75rem,
+      transparent 11.85rem,
+      transparent 12rem
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0,
+      transparent 7.7rem,
+      rgba(126, 181, 178, 0.045) 7.75rem,
+      transparent 7.85rem,
+      transparent 8rem
+    );
+  mix-blend-mode: screen;
+}
+
+.webcore-atmosphere::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 45%, transparent 35%, rgba(0, 0, 0, 0.32) 100%),
+    linear-gradient(115deg, transparent 20%, rgba(151, 205, 200, 0.035) 48%, transparent 70%);
+}
+
+@media (max-width: 719px) {
+  .webcore-atmosphere {
+    opacity: 0.1;
+    background-size: auto, 8rem 8rem, 8rem 8rem;
+  }
 }
 
 /* Animated film grain */
