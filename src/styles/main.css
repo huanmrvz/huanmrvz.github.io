@@ -1213,16 +1213,35 @@ button {
     rotate: -0.7deg;
   }
 
-  .work-item--svoya-igra {
-    grid-column: 10 / span 3;
-    grid-row: 1;
-    margin-top: 0;
-    rotate: 0.6deg;
-  }
-
   .work-item--burger-cut {
     grid-column: 4 / span 8;
     grid-row: 2;
+    margin-top: 0;
+    rotate: -0.3deg;
+  }
+
+  /* Override the older :nth-child() offsets from the tablet layout. */
+  .works-grid > .work-item.work-item--fonts-motion {
+    margin-top: 0;
+    rotate: -0.8deg;
+  }
+
+  .works-grid > .work-item.work-item--qwiz-ny {
+    margin-top: 10rem;
+    rotate: 0.6deg;
+  }
+
+  .works-grid > .work-item.work-item--glidex {
+    margin-top: 0;
+    rotate: 0.8deg;
+  }
+
+  .works-grid > .work-item.work-item--hair-care {
+    margin-top: 12rem;
+    rotate: -0.7deg;
+  }
+
+  .works-grid > .work-item.work-item--burger-cut {
     margin-top: 0;
     rotate: -0.3deg;
   }
